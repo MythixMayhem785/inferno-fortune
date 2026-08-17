@@ -1,0 +1,2 @@
+# inferno-fortune
+Slot machine 
